@@ -12,8 +12,13 @@ The Word2Vec Rest server needs the following requirements:
 4. Flask 0.10 or later
 
 ### Hardware
-Since all embeddings are hold in the memory, the underlying system requires at least 20 GB ram, depending on which embeddings are loaded. In fact, for smaller embedding files less system memory is required. In the very near future, we will provide a link to our Word2Vec rest server, which can be used for word2vec similarity computation without setting up an own server.
- 
+Since all embeddings are hold in the memory, the underlying system requires at least 40 GB ram memory, depending on which embeddings are loaded. In fact, for smaller embedding files less system memory is required. If your system does not provide the necessary requirements, you can use our Word2VecRest server under the following link:
+
+[http://zaire.dimis.fim.uni-passau.de:8999/doser/Word2VecRest/w2vsim](http://zaire.dimis.fim.uni-passau.de:8999/doser/Word2VecRest/w2vsim) 
+
+or
+
+[http://zaire.dimis.fim.uni-passau.de:8999/doser/Word2VecRest/d2vsim](http://zaire.dimis.fim.uni-passau.de:8999/doser/Word2VecRest/d2vsim)
 
 ## Setup
 
